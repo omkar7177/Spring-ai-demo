@@ -17,9 +17,9 @@ public class OllamaServiceImpl implements OllamaService{
 
     @Override
     public Bio getChat(String prompt) {
-        Bio response = chatClient.prompt(prompt)
+        chatClient.prompt(prompt)
                 .call()
-                .entity(Bio.class);
+                .entity(Bio.class)
 //                .user(prompt)
 //                .system("act as a cricket expert")
 //                .call()

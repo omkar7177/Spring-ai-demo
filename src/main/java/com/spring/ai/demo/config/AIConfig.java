@@ -24,6 +24,8 @@ public class AIConfig {
     public ChatClient chatClient(OpenAiChatModel openAiChatModel) {
         return ChatClient.builder(openAiChatModel)
                 .defaultOptions(OpenAiChatOptions.builder()
+
+
                         .model("gpt-4o-mini")
                         .temperature(0.3)
                         .maxTokens(100))
